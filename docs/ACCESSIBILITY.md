@@ -1,0 +1,5 @@
+# Interaction accessibility
+
+The title select and page/day ranges are native labeled controls. Home/End set endpoints; add, remove and reorder actions are native buttons with title-specific accessible names. Reordering restores focus to the corresponding action when feasible, otherwise to the title's Remove button or the add selector. The applied result does not change until native Apply. The status region announces changes and disabled Undo corresponds to empty history.
+
+The schedule uses actual table headers, inclusive page ranges, and text values. Its region has a keyboard focus target and local horizontal overflow at narrow widths; the document itself must not overflow. The unallocated list and numeric receipts are visible independently of color, and empty states are explicit. Each original cover has descriptive alternative text. Responsive navigation wraps, and reduced motion disables smooth scrolling and transitions. These are design intentions and targeted browser checks, not a full audit or accessibility certification.
