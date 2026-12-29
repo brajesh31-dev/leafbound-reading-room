@@ -1,0 +1,7 @@
+# Original reading-room design
+
+Leafbound uses midnight ink, butter paper, vermilion marks and an editorial serif. A two-part home masthead and an independently illustrated three-cover desk composition introduce the five-title catalogue. Each title has a separate detail page with its own original vector cover. The actual allotment is a separate functional workbench with a dark draft panel and a clear paper ledger, including local horizontal scrolling for the schedule at narrow widths.
+
+The official [Framer The Reading Room marketplace listing](https://www.framer.com/marketplace/templates/the-reading-room/) supplied only broad literary editorial hierarchy. No source, layout, art, text, visual style specifics, font, Framer project or license was acquired or copied. All seven SVGs are independently authored geometric vector compositions: five fictional zine covers (triangular folds, nested squares, blue bands, vermilion registration mark, orbit), a desk arrangement built from original geometry and an independent seal. No real literary excerpt, title attribution or publisher branding is included; titles are invented as demonstrations and are not claims to real books.
+
+The interface uses native input, actionable row controls, actual numeric table rows and explicit remaining page lists. No decorative generic dashboard, external runtime font, audio or collection of personal reading history.
